@@ -15,12 +15,10 @@ Imagine receiving a convincing video of your dean cancelling an exam. Before you
 
 | Presenter | Assigned part | Student number |
 | --- | --- | --- |
-| Carter | Slides 1–2, fictional announcement and 2026 deadlines | Pending approved handling |
-| Nikita | Slide 3, risk and the hiring example | Pending approved handling |
-| Ilia | Slide 4, company responsibilities and deepfake disclosure | Pending approved handling |
-| Maks | Slides 5–6, social impact, innovation and discussion | Pending approved handling |
-
-The team must confirm full names and the instructor’s requirements for student numbers before publishing personal information in this public repository.
+| Carter | Slides 1–2, fictional announcement and 2026 deadlines | 116760265 |
+| Nikita | Slide 3, risk and the hiring example | 115459257 |
+| Ilia | Slide 4, company responsibilities and deepfake disclosure | 138458252 |
+| Maks | Slides 5–6, social impact, innovation and discussion | 137117255 |
 
 ## Why this is news
 
