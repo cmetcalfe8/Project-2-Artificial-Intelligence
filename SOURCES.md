@@ -8,7 +8,7 @@ Research cut-off for CEP146 is 16 December 2026. The AI Act is Regulation (EU) 2
 
 [Digital Omnibus on AI, Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32026R1744)
 
-European Parliament and Council, 8 July 2026. Official Journal, 24 July 2026. Article 1, points 39–40, amends the transition and application dates. EUR-Lex sometimes requires a JavaScript check. The next two entries reproduce the operative provisions.
+European Parliament and Council, 8 July 2026. Official Journal, 24 July 2026. Article 1, points 39–40, amends the transition and application dates. The next two entries give the consolidated wording.
 
 ### S2
 
@@ -84,41 +84,27 @@ European Commission, updated 1 December 2026. Explains the goals of disclosure, 
 
 European Commission, updated 27 November 2026. Overview of the risk framework, spam filters, hiring, safeguards and implementation dates. The overview simplifies the underlying classification rules.
 
-## Technical references
-
-### S14
-
-[C2PA Implementation Guidance, version 1.2](https://spec.c2pa.org/specifications/specifications/1.2/guidance/Guidance.html)
-
-Coalition for Content Provenance and Authenticity, October 2022. Section 4.2.1 explains metadata loss and possible recovery with fingerprints or watermarks. Technical background only. It predates the Act.
-
-### S15
-
-[Output options](https://sharp.pixelplumbing.com/api-output/)
-
-Sharp project, undated documentation. See toBuffer, withExif and keepExif. The project test used sharp 0.35.6. Other encoders can use different defaults.
-
 ## Recording and publishing
 
-### S16
+### S14
 
 [Record your presentation](https://support.microsoft.com/en-gb/powerpoint/record-your-presentation)
 
 Microsoft Support, undated. Camera and microphone controls in recent PowerPoint versions. Interfaces differ by edition.
 
-### S17
+### S15
 
 [Turn your presentation into a video](https://support.microsoft.com/en-gb/powerpoint/turn-your-presentation-into-a-video)
 
 Microsoft Support, undated. Windows export settings and recorded timings. Check the finished file after export.
 
-### S18
+### S16
 
 [Upload YouTube videos](https://support.google.com/youtube/answer/57407?hl=en)
 
 YouTube Help, undated. Studio upload steps and audience choices. The uploader must choose settings appropriate to the actual video.
 
-### S19
+### S17
 
 [Change video privacy settings](https://support.google.com/youtubecreatorstudio/answer/157177?hl=en)
 
@@ -132,8 +118,7 @@ YouTube Studio Help, undated. Distinguishes Public from Unlisted and Private. Ve
 | 2 | S1–S4, S10 and S11 establish the timeline. |
 | 3 | S3, S4, S7–S9 and S13 support the risk examples. |
 | 4 | S4, S6 and S12 distinguish technical marking from audience disclosure. |
-| 5 | S14–S15 explain the risk and software behaviour. The measured results come from the project’s own JPEG test. |
-| 6 | S4, S12 and S14 support the rationale and limitations. The impact on a small team is a scenario, with no measured cost estimate. |
-| 7 | The question is a policy hypothetical. It makes no claim that every platform has a duty to restore a label. |
+| 5 | S4 and S12 explain accessibility and the risk of deception. The translation and the possible delay to a small team’s work are hypothetical. |
+| 6 | S4 and S6 explain which roles the law covers. The question asks who should warn viewers after a repost. It leaves the policy choice open. |
 
 The cover uses an original AI-generated illustration of a fictional dean. The timeline and risk comparison are original arrangements of the cited material. No external photographs, news footage, voices or personal student data were used as visual assets.

@@ -9,12 +9,12 @@ The news for December is a deadline for providers of existing generative systems
 | 2 August 2026 | Article 50 began to apply generally. | Covered deployers had to disclose deepfakes. Providers of covered systems newly placed on the market had to support marking and detection. [S3](../SOURCES.md#s3) [S4](../SOURCES.md#s4) [S11](../SOURCES.md#s11) |
 | 2 December 2026 | The Article 111(4) transition ended. | Providers of covered systems already on the market **before 2 August** had to comply with Article 50(2) by this date. It was a four-month extension for that duty alone. [S2](../SOURCES.md#s2) [S11](../SOURCES.md#s11) |
 
-## A release-date test
+## Why the release date matters
 
-Suppose two otherwise identical EU video generators produce realistic synthetic clips. One first entered the market on 1 August. Its provider had until 2 December to meet the marking obligation. The other first entered the market on 3 August. Its provider needed that feature at launch. An agency using either tool to make a covered deepfake on 10 August already faced the separate disclosure duty. These are examples, not reports of actual companies.
+Suppose two otherwise identical EU video generators produce realistic synthetic clips. One first entered the market on 1 August. Its provider had until 2 December to meet the marking obligation. The other first entered the market on 2 August. Its provider needed that feature at launch. An agency using either tool to make a covered deepfake on 10 August already faced the separate disclosure duty. Both companies are fictional. The word “before” in [Article 111(4)](../SOURCES.md#s2) excludes a first release on 2 August itself.
 
 ## Why high-risk dates can look different
 
 The amended Article 113 phases in specified Chapter III rules for Annex III high-risk uses on **2 December 2027** and for Annex I product-related high-risk systems on **2 August 2028**. The exclusions and existing-system provisions still matter. Neither date postpones Article 50. [S1](../SOURCES.md#s1) [S2](../SOURCES.md#s2) [S3](../SOURCES.md#s3) [S13](../SOURCES.md#s13)
 
-The talk uses the code, August start and December deadline. The dates for high-risk systems stay in these notes so the video can explain the recent event in under three minutes.
+Slide 2 covers the June code, August start and December deadline. The dates for high-risk systems stay in these notes so the video can explain the recent event in under three minutes.

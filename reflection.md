@@ -36,7 +36,7 @@ Pending actual feedback. Identify a change worth making and a suggestion the gro
 
 ### B1. How You Used AI During Research
 
-Carter supplied the EU AI Act topic, the team’s speaking roles and the professor’s instructions. ChatGPT Work searched official sources, compared dates, wrote the initial research notes, designed the presentation and generated its fictional cover illustration. It also wrote the timed script, built and ran the metadata test, and prepared the evaluation records and this reflection draft.
+Carter supplied the EU AI Act topic, the team’s speaking roles and the professor’s instructions. ChatGPT Work searched official sources, compared dates, wrote the initial research notes, designed the presentation and generated its fictional cover illustration. It also wrote the first timed script and prepared the empty evaluation records and this reflection draft.
 
 ChatGPT Work used Carter’s connected GitHub account to organize the repository, create Issues and branches, and upload the project materials through commits and pull requests. Those automated actions appear under the connected account. They do not establish that any student personally wrote or reviewed the generated work. The students are responsible for their own contributions, recording, evaluation prompts and opinions.
 
@@ -44,14 +44,14 @@ ChatGPT Work used Carter’s connected GitHub account to organize the repository
 
 One specific request was to distinguish new legal deadlines from earlier proposals. The resulting [timeline](research-notes/current-events.md) shows why two sources could give different dates. A company with a qualifying generator already on the market before 2 August had until 2 December for machine-readable marking. An agency making a covered deepfake in August already had a duty to tell viewers. That distinction gave the talk a concrete example for the two roles.
 
-The [image test](code-demos/README.md) also made a technical claim checkable. Two copies ended up exactly 420 pixels wide, but only the one exported with EXIF retention kept the sample tag.
+The revised script applies that distinction to one story. The company behind the generator marks the clip for software. The agency tells the people watching it that AI made the video. The example gives each responsibility a specific audience.
 
 ### B3. What Did Not Work Well
 
 The initial AI-assisted search surfaced an August start date that was incomplete on its own. Using only that date would have missed the December transition. The June code announcement preceded the July amendment. ChatGPT Work checked the narrower rule in [Article 111(4)](SOURCES.md#s2) and compared it with the [Commission FAQ](SOURCES.md#s11). Direct access to the EUR-Lex page also hit a verification screen, so the readable consolidated text mattered.
 
-There was another limit to the technical example. A simple file tag is easy to change or remove. Slide 5 reports what happened to that field and leaves the stronger claim about a real video watermark untested.
+ChatGPT Work initially developed and ran an optional experimental demonstration. It took time away from explaining what a viewer should know about a deepfake. The group chose to remove it to simplify the presentation. Carter supplied a six-slide outline and draft wording. ChatGPT Work revised the deck, speaker notes, script and repository to follow that decision. The [research log](research-notes/research-process-log.md) records the change.
 
 ### B4. Overall Reflection
 
-The preparation process produced a source trail and a test the group can repeat. Neither one establishes how the four students experienced the work. **Pending group input.** Explain what changed in your research process, which result you trusted or questioned most and what you would do differently next time.
+The source checks and the decision to shorten the presentation document how the project changed. The four students still need to describe their own experience. **Pending group input.** Explain what changed in your research process, which result you trusted or questioned most and what you would do differently next time.
