@@ -1,18 +1,48 @@
 # ChatGPT evaluation
 
-**Pending. No evaluation has been conducted.** Use a fresh ChatGPT conversation with access to the actual project. Follow the [evaluation checklist](README.md).
+AI Project Evaluation — ChatGPT
+Model: GPT-6.2
+Project: Regulating Intelligence — The EU AI Act and Deepfake Disclosure
+Course: CEP146 — Seneca Polytechnic
+Evaluation date: December 16, 2026
+1. Suggested Grade
+Category	Maximum	Awarded
+Content & Presentation	25	23
+GitHub Collaboration	25	17
+AI Evaluation Setup	25	16
+Reflection Quality	25	15
+Total	100	71
+2. Grading Breakdown
+Content & Presentation — 23/25
+The project explores a highly relevant current event concerning the EU AI Act and its 2026 transparency requirements. The central legal claims regarding the August and December implementation deadlines are supported by official European Commission sources. AI Act Service Desk
 
-| Record | Status |
-| --- | --- |
-| Model and version | Pending actual session |
-| Date and repository commit | Pending review |
-| Public video and any additional inputs | Awaiting recording |
-| Materials the model could verify | Record after the response |
+The presentation explains complex legislation using accessible examples, particularly the fictional deepfake of a college dean cancelling an exam. The script is well organized, distributes speaking time fairly and concludes with a meaningful discussion question.
 
-## Full student-written prompt
+Two marks were deducted because the actual video playback, presentation delivery and final runtime could not be independently verified.
+GitHub Collaboration — 17/25
+The repository demonstrates strong organization and appropriate use of GitHub features, including:
+- 18 commits on the main branch.
+- Four branches.
+- Four merged pull requests.
+- Twelve Issues, eight of which are closed.
+- Clearly organized research and presentation materials.
+However, the accessible main-branch commit history shows only one contributor account. Individual contributions from the remaining members could not be independently verified. GitHub Discussions participation and peer engagement also remain unverified, and the README contains incomplete student information.
+AI Evaluation Setup — 16/25
+The evaluation prompt is clear, concise and includes both required links and the grading rubric. The repository contains appropriately organized files for documenting the evaluations.
 
-*Awaiting the exact text used, including both links and the four-category rubric.*
+The remaining deductions relate to the second independent evaluation and the complete prompt-and-response records not yet being saved. These are outstanding tasks rather than weaknesses in the evaluation prompt itself.
+Reflection Quality — 15/25
+Part B of the reflection is concise and demonstrates an understanding of AI's usefulness and limitations.
 
-## Full model response
+The example concerning confusion between the EU AI Act's August and December deadlines is particularly effective because it demonstrates why AI-generated information should be checked against authoritative sources.
 
-*Awaiting the unedited reply. Keep any limitations and follow-up exchanges in order.*
+The reflection could provide more specific examples of the research process and the group's decision-making. Part A remains incomplete, which is understandable because it depends on receiving both AI evaluations.
+3. Three Strengths
+Strength	Explanation
+Relevant and timely topic	The project focuses on recent regulatory developments rather than simply providing a general overview of AI.
+Accessible explanation	Relatable examples make complicated legal and technical concepts understandable to college students.
+Repository organization	Research documents, sources, presentation materials and project-management files are clearly structured.
+4. Three Areas for Improvement
+Improvement	Explanation
+Collaboration evidence	Provide clearer evidence of meaningful contributions from every group member.
+Reflection depth	Include additional specific examples of AI's limitations and explain the
