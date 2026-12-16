@@ -46,11 +46,6 @@ Start with the [campus example and scope](research-notes/eu-ai-act-overview.md).
 
 The key legal texts are [Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), [Article 111(4)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111) and [Article 113](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113). The [Commission FAQ](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act) explains the grace period.
 
-## Evaluations and reflection
-
-ChatGPT Work helped research the topic, prepare the slides and script, and update GitHub. The [research log](research-notes/research-process-log.md) records the group’s decisions and the work that still requires student review.
-
-The students will write the evaluation prompts after the public video is ready. Both records are pending. The [reflection](reflection.md) documents the preparation work and identifies where group judgments are still needed.
 
 [Evaluation rubric](ai-evaluation/README.md) · [ChatGPT record](ai-evaluation/chatgpt.md) · [Second model record](ai-evaluation/second-ai-model.md)
 
