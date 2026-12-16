@@ -84,41 +84,5 @@ European Commission, updated 1 December 2026. Explains the goals of disclosure, 
 
 European Commission, updated 27 November 2026. Overview of the risk framework, spam filters, hiring, safeguards and implementation dates. The overview simplifies the underlying classification rules.
 
-## Recording and publishing
-
-### S14
-
-[Record your presentation](https://support.microsoft.com/en-gb/powerpoint/record-your-presentation)
-
-Microsoft Support, undated. Camera and microphone controls in recent PowerPoint versions. Interfaces differ by edition.
-
-### S15
-
-[Turn your presentation into a video](https://support.microsoft.com/en-gb/powerpoint/turn-your-presentation-into-a-video)
-
-Microsoft Support, undated. Windows export settings and recorded timings. Check the finished file after export.
-
-### S16
-
-[Upload YouTube videos](https://support.google.com/youtube/answer/57407?hl=en)
-
-YouTube Help, undated. Studio upload steps and audience choices. The uploader must choose settings appropriate to the actual video.
-
-### S17
-
-[Change video privacy settings](https://support.google.com/youtubecreatorstudio/answer/157177?hl=en)
-
-YouTube Studio Help, undated. Distinguishes Public from Unlisted and Private. Verify playback while signed out.
-
-## Evidence by slide
-
-| Slide | Evidence |
-| --- | --- |
-| 1 | The dean and cancelled exam are fictional. S6 defines deepfakes. |
-| 2 | S1–S4, S10 and S11 establish the timeline. |
-| 3 | S3, S4, S7–S9 and S13 support the risk examples. |
-| 4 | S4, S6 and S12 distinguish technical marking from audience disclosure. |
-| 5 | S4 and S12 explain accessibility and the risk of deception. The translation and the possible delay to a small team’s work are hypothetical. |
-| 6 | S4 and S6 explain which roles the law covers. The question asks who should warn viewers after a repost. It leaves the policy choice open. |
 
 The cover uses an original AI-generated illustration of a fictional dean. The timeline and risk comparison are original arrangements of the cited material. No external photographs, news footage, voices or personal student data were used as visual assets.
