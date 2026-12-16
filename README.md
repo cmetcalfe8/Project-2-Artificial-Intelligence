@@ -5,7 +5,7 @@
 **Seneca Polytechnic · CEP146 · Essential Tools for Programmer**  
 AI Current Event Project · 16 December 2026
 
-**Public YouTube video** — Pending recording and a verified public watch link.
+**Public YouTube video** — [Project 2 video](https://youtu.be/WsIREHOXFJo)
 
 Imagine receiving a convincing video of your dean cancelling an exam. Before you turn around, how could you tell whether the clip was genuine? Our six-slide presentation follows this fictional deepfake from the company that provides the AI tool to the agency that shows the video to students.
 
