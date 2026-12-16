@@ -16,15 +16,3 @@
 | [#11](https://github.com/cmetcalfe8/Project-2-Artificial-Intelligence/issues/11) | Ilia | Reply to a different CEP146 group in GitHub Discussions |
 | [#12](https://github.com/cmetcalfe8/Project-2-Artificial-Intelligence/issues/12) | Carter | Audit the main branch and submit the repository link |
 
-## How to contribute
-
-1. Accept any pending GitHub invitation. Confirm your task on its Issue. Keep decisions in [Discussions](https://github.com/cmetcalfe8/Project-2-Artificial-Intelligence/discussions), with links from the relevant Issue.
-2. Start from the latest version of [main](https://github.com/cmetcalfe8/Project-2-Artificial-Intelligence/tree/main). Confirm your speaking part in the [timed script](../presentation-materials/script.md) and check the corresponding slide and notes.
-3. Use your own account and branch for a meaningful change. For example, clarify a borderline hiring case or explain how a student could verify a campus announcement. Include evidence and explain the reasoning.
-4. Open a pull request into main and link the Issue. Ask a teammate to review it. Record the outcome and close the Issue only once its criteria are satisfied.
-
-The initial generated files and automated commits do not establish personal contributions from the four students. Use actual review comments and changes. Do not split the same change between names for credit.
-
-## Peer discussion candidate
-
-The [AI in College Learning and Assessment group](https://github.com/cedrickutluk/CEP146-AI-Current-Event/blob/main/README.md) asks what students should demonstrate independently when AI is permitted. Their README directs readers to [Discussion #26](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26). Verify the thread and course eligibility before replying. Link the posted comment in [Issue #11](https://github.com/cmetcalfe8/Project-2-Artificial-Intelligence/issues/11).
