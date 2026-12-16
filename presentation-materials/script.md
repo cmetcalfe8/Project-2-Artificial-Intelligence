@@ -2,71 +2,63 @@
 
 ## The EU AI Act and deepfake disclosure
 
-**Target length of 2:45.** The 346 spoken words average about 126 words per minute including pauses. These are rehearsal estimates. The acceptable finished runtime is 2:30–3:00.
+**Target duration of 2:45** for 350 spoken words, averaging about 127 words per minute with pauses. The finished video must run 2:30–3:00.
 
-| Speaker | Slides | Time | Words |
-| --- | --- | --- | ---: |
-| Carter | 1–2 | 0:00–0:41 | 84 |
-| Nikita | 3 | 0:41–1:20 | 83 |
-| Ilia | 4–5 | 1:20–2:06 | 96 |
-| Maks | 6–7 | 2:06–2:45 | 83 |
+| Speaker | Slides | Time | Seconds | Words |
+| --- | --- | --- | ---: | ---: |
+| Carter | 1–2 | 0:00–0:40 | 40 | 88 |
+| Nikita | 3 | 0:40–1:20 | 40 | 86 |
+| Ilia | 4 | 1:20–2:05 | 45 | 93 |
+| Maks | 5–6 | 2:05–2:45 | 40 | 83 |
 
-Read only the quoted paragraphs. The names and directions are silent. The dean and the incident are fictional.
+Read only the quoted paragraphs. The dean and the exam announcement are fictional.
 
-## Slide 1 · Carter · 0:00–0:20 (20 seconds)
+## Slide 1 · Regulating Intelligence (Introduction)
 
-**Regulating Intelligence**
+**Carter · 0:00–0:20 (20 seconds)**
 
-> Imagine you’re halfway to campus when a video pops up. It’s your dean saying today’s exam is cancelled. It looks like her. It sounds like her. Would you turn around? In our example, she never said it. Someone made a deepfake.
+> Imagine you’re on your way to college when a video pops up in your group chat. It’s your dean saying today’s exam is cancelled. You recognize her voice. Would you turn around? In our story, she never said it. It’s a deepfake.
 
-*Pause after “turn around?” Advance after “deepfake.” Carter continues.*
+*Pause after “Would you turn around?” Advance after “deepfake.” Carter continues.*
 
-## Slide 2 · Carter · 0:20–0:41 (21 seconds)
+## Slide 2 · The EU’s 2026 Transparency Deadlines
 
-**The EU’s 2026 transparency deadlines**
+**Carter · 0:20–0:40 (20 seconds)**
 
-> In June, the European Commission published a voluntary guide to labelling AI content. The AI Act’s transparency rules started on August second. Providers of generative systems already on the market before then had until December second to make synthetic output detectable by software.
+> In June, the European Commission published a voluntary code for labelling AI content. The EU AI Act’s transparency rules generally took effect on August second. Providers of AI generators on the EU market before then had until December second to make synthetic content detectable by software.
 
-*Leave the timeline visible through “software.” Cut to Nikita on slide 3.*
+*Emphasize the two deadlines. Switch to Nikita after “software.”*
 
-## Slide 3 · Nikita · 0:41–1:20 (39 seconds)
+## Slide 3 · How the EU AI Act Works
 
-**How the EU AI Act treats different uses**
+**Nikita · 0:40–1:20 (40 seconds)**
 
-> The EU AI Act is a law that sets rules according to how people use AI and what could go wrong. Think about your inbox. A spam filter usually poses little risk. Software that ranks résumés can cost someone an interview, so it generally counts as high risk. Inferring employees’ emotions at work is generally banned. And if a chatbot could pass for a person, it normally has to identify itself. That’s a transparency rule. The same idea applies to our fake announcement.
+> The EU AI Act looks at how people use AI and what could go wrong. Take a spam filter. If it makes a mistake, you can usually find the email in your junk folder. If AI ranks your job application too low, you might never get an interview. That’s why hiring tools like that generally count as high risk. It even bans using AI to score morale by reading emotions from employees’ faces. And a chatbot that seems human usually has to tell you it’s AI.
 
-*Hold for the four examples. After “announcement,” advance and switch to Ilia.*
+*Pause after the interview example. Switch to Ilia after “it’s AI.”*
 
-## Slide 4 · Ilia · 1:20–1:44 (24 seconds)
+## Slide 4 · Deepfake Disclosure and Company Responsibilities
 
-**Who marks the video and who tells viewers?**
+**Ilia · 1:20–2:05 (45 seconds)**
 
-> Say a marketing agency in Europe makes that clip using a video generator. Under Article fifty, the provider has to mark the output so software can detect it. The agency has a separate job. It has to tell viewers clearly that AI generated the video when they first see it.
+> So who has to tell you the dean’s video is fake? Imagine a marketing agency in Europe uses an AI video generator to create that announcement. Under Article fifty, the two companies have different responsibilities. The company that provides the generator has to mark the video so software can recognize that AI made it. You might never see that mark on your phone. The agency must also clearly disclose that AI made the clip when viewers first see it. For example, the video could open with a notice saying, “AI generated this video.”
 
-*Advance after “first see it.” Ilia continues with the test results.*
+*Read the example notice aloud. Switch to Maks after “this video.”*
 
-## Slide 5 · Ilia · 1:44–2:06 (22 seconds)
+## Slide 5 · Implications for Society and Innovation
 
-**What survives an image resize?**
+**Maks · 2:05–2:33 (28 seconds)**
 
-> Here’s a programming example. Our test added a tag to a copy of the cover image. Resizing it with the default settings erased the tag. Turning on metadata retention kept it. That’s a simple image test, but it shows why developers should check the exported file.
+> That notice might make you check the college website before heading home. But the college could also use AI to translate a real announcement. A label tells you how someone made the clip. You still need to check the facts. Designing accessible notices also takes time and money. A small company might have to delay a new feature.
 
-*Point out the two 420 px exports. After “exported file,” switch to Maks.*
+*Advance after “new feature.” Maks continues.*
 
-## Slide 6 · Maks · 2:06–2:33 (27 seconds)
+## Slide 6 · Conclusion and Discussion Question
 
-**What does a label tell a student?**
-
-> A warning might make you check the college website before you skip the exam. But an AI label can’t tell you whether the exam is actually happening. Testing every export format also takes time. For a small team, that could mean delaying a new feature. The hard part is keeping the warning with the clip as it travels.
-
-*Advance after “travels.” Maks stays on camera.*
-
-## Slide 7 · Maks · 2:33–2:45 (12 seconds)
-
-**Discussion**
+**Maks · 2:33–2:45 (12 seconds)**
 
 > If a platform strips the AI label from a deepfake when someone reposts it, who should be responsible for warning the next viewer, and why?
 
-*Hold the question on screen through the final word. End here without an outro.*
+*Hold the question on screen through “and why?” End without an outro.*
 
 [Recording guide](recording-guide.md) · [Slide references](../SOURCES.md#evidence-by-slide)
