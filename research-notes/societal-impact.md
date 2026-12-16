@@ -4,14 +4,13 @@ A realistic cancellation announcement could make a student skip an exam. Seeing 
 
 ## Limits of the signal
 
-A legitimate translation might use a synthetic voice to convey an accurate message. A misleading clip could lose its metadata during distribution. A mark describes how someone made the media. It cannot establish whether a campus actually cancelled an exam. [S4](../SOURCES.md#s4) [S14](../SOURCES.md#s14)
+A college might use an AI voice to translate an accurate announcement for international students. A similar notice could appear on the fake cancellation. Both labels would describe how someone made the clip. Only the college can confirm the exam schedule. [S4](../SOURCES.md#s4) [S12](../SOURCES.md#s12)
 
 ## Trade-offs for a small team
 
 - **Access.** A tiny icon can be easy to miss on a phone. Clear wording and accessible alternatives take design and testing time. Article 50(5) requires accessible information by the first interaction or exposure. [S4](../SOURCES.md#s4)
-- **Cost.** Every additional export path can add a regression test. A small team might postpone a feature to support multiple formats. This is a plausible trade-off, not a measured effect on innovation.
-- **Privacy.** Copying every field to keep an origin record could also copy information unrelated to that purpose. A team could test preserving just the necessary fields and validating them after conversion.
-- **Responsibility.** The generator can mark the file, the creator can explain it, and a platform may control what survives a repost. Their technical influence is different from their legal role. [S4](../SOURCES.md#s4) [S6](../SOURCES.md#s6)
+- **Innovation.** A small company might have to choose between making notices work well for viewers who use screen readers and releasing a new translation feature on time. The possible delay illustrates a trade-off. We have no estimate of its cost or frequency.
+- **Responsibility.** A platform may control whether the next viewer sees the agency’s notice. Its ability to show a warning does not by itself establish a legal duty under Article 50. [S4](../SOURCES.md#s4) [S6](../SOURCES.md#s6)
 
 ## Discussion
 

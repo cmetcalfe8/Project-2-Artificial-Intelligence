@@ -16,6 +16,6 @@ A business can fill more than one role. Whether a service that hosts a repost al
 
 A Canadian developer could work for a company that places an AI system on the EU market. The Act can reach providers outside the EU and, in some circumstances, providers or deployers whose output is used in the EU. A classroom project in Ontario does not automatically fall within that scope. [S5](../SOURCES.md#s5)
 
-The immediate programming lesson is to define two acceptance tests. Can software detect the mark after export? Can a viewer understand the disclosure before acting on the video? Success on one says little about the other.
+For the student, two questions matter. Did the dean actually record the message? Has the college changed the exam schedule? A disclosure may answer the first question. The registrar can answer the second.
 
 See [the 2026 events](current-events.md) and [the detailed obligations](transparency-and-enforcement.md).
