@@ -1,5 +1,31 @@
 # ChatGPT evaluation
 
+## Prompt 
+We are four computer programming students at Seneca Polytechnic completing our CEP146 AI Current Event Project about the EU AI Act and deepfake disclosure.
+
+Please evaluate our project objectively using the following links and grading rubric.
+
+GitHub: https://github.com/cmetcalfe8/Project-2-Artificial-Intelligence
+
+YouTube: https://youtu.be/WsIREHOXFJo
+
+Grading Rubric
+Content & Presentation (25): Accuracy, relevance, clarity, presentation length, team participation and discussion question.
+
+GitHub Collaboration (25): Repository organization, individual contributions, Issues, branches, pull requests and Discussions.
+
+AI Evaluation Setup (25): Prompt quality, inclusion of the rubric and documentation of AI responses.
+
+Reflection Quality (25): Research experiences, specific examples, critical thinking and comparison of AI feedback.
+
+Provide a score for each category, an overall grade out of 100, three strengths and three areas for improvement.
+
+Please acknowledge that Part A of our reflection and the final evaluation documents will be completed after receiving your feedback. Distinguish outstanding requirements from weaknesses in the completed work.
+
+Be fair, explain your deductions and identify anything you cannot independently verify.
+
+## Response
+
 AI Project Evaluation — ChatGPT
 Model: GPT-6.2
 Project: Regulating Intelligence — The EU AI Act and Deepfake Disclosure
